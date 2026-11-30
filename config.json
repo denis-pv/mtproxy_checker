@@ -1,0 +1,26 @@
+{
+  "threads": 20,
+  "tcp_timeout": 5.0,
+  "mt_timeout": 8.0,
+  "half_life_days": 7,
+  "min_eff": 2,
+  "route_interface": "vpn_vds2",
+  "route_comment": "mtproto",
+  "stale_warn_hours": 24,
+  "dormant_fail_streak": 5,
+  "dormant_no_success_days": 14,
+  "dormant_batch": 10,
+  "absent_to_dormant_days": 30,
+  "archive_days": 180,
+  "compact_observations": 100,
+  "seed_from_v3": true,
+  "control_targets": ["1.1.1.1:443", "yandex.ru:443"],
+  "control_timeout": 5.0,
+  "watchdog_every_checks": 50,
+  "watchdog_every_sec": 60,
+  "sources": [
+    "https://raw.githubusercontent.com/tgmtproxy/telegram-mtproto-proxy-list/main/proxies.txt",
+    "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/verified.txt",
+    "https://raw.githubusercontent.com/kort0881/telegram-proxy-collector/main/proxy_all.txt"
+  ]
+}

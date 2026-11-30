@@ -1,0 +1,11 @@
+{
+  "threads": 20,
+  "tcp_timeout": 5.0,
+  "mt_timeout": 8.0,
+  "route_interface": "vpn_vds2",
+  "sources": [
+    "https://raw.githubusercontent.com/tgmtproxy/telegram-mtproto-proxy-list/main/proxies.txt",
+    "https://raw.githubusercontent.com/SoliSpirit/mtproto/master/verified.txt",
+    "https://raw.githubusercontent.com/kort0881/telegram-proxy-collector/main/proxy_all.txt"
+  ]
+}
